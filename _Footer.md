@@ -1,0 +1,1 @@
+Lampa was develped at the James Hutton Institute/James Hutton Ltd and was funded by Syngenta
