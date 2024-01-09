@@ -8,3 +8,5 @@ Lampa is a web-based application, so there is no need to install anything on you
 ## 2. Creating Your First Project
 Follow these simple steps to start to use Lampa with some example data. To start with we need to download our example dataset. You can get a copy of it from here [link to example dataset]. Once you have downloaded the example dataset we can get started by clicking "Get Started" from the main body or "Plot Data" from the top right hand side menu. The example dataset is a small dataset which contains data that will allow you to start to explore the features that Lampa offers.
 
+### Step 1: Upload Your Data:
+Start by clicking on the “Choose File” button on the left hand side menu then navigate through your local drive to upload your data in either CSV or Excel format.
